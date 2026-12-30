@@ -1,4 +1,4 @@
-export type ActId = 'boot' | 'field' | 'countdown' | 'ignition' | 'era2027' | 'core';
+﻿import type { ActId } from '../scenes/acts';
 
 export interface ActCue {
   id: ActId;
