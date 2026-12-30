@@ -1,0 +1,10 @@
+{
+  "name": "2027 Signal",
+  "short_name": "2027",
+  "start_url": "/gift-2027/",
+  "scope": "/gift-2027/",
+  "display": "standalone",
+  "background_color": "#04030a",
+  "theme_color": "#04030a",
+  "icons": []
+}
